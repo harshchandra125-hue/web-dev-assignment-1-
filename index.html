@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>3 Cards per Row</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f3f4f6;
+      padding: 20px;
+    }
+
+    .cards-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 cards in one row */
+      gap: 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 16px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.4;
+    }
+
+    /* Optional: make it stack on small screens */
+    @media (max-width: 900px) {
+      .cards-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 in a row on tablet */
+      }
+    }
+
+    @media (max-width: 600px) {
+      .cards-container {
+        grid-template-columns: 1fr; /* 1 in a row on mobile */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cards-container">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x160" alt="Card Image 1">
+      <h3>Card Title 1</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec non velit vel arcu.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x160" alt="Card Image 2">
+      <h3>Card Title 2</h3>
+      <p>Aliquam erat volutpat. Integer luctus, nibh sed viverra vehicula, elit felis dictum ipsum.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x160" alt="Card Image 3">
+      <h3>Card Title 3</h3>
+      <p>Sed at orci vitae lectus elementum bibendum. Praesent laoreet lacus at neque.</p>
+    </div>
+
+    <!-- Extra cards to show multiple rows (still 3 per row on large screens) -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x160" alt="Card Image 4">
+      <h3>Card Title 4</h3>
+      <p>Vivamus blandit, lacus sed luctus posuere, turpis ipsum lobortis justo.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x160" alt="Card Image 5">
+      <h3>Card Title 5</h3>
+      <p>Morbi sed mi rutrum, accumsan leo vel, efficitur mi. Vestibulum a leo sed urna.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x160" alt="Card Image 6">
+      <h3>Card Title 6</h3>
+      <p>Curabitur ultricies sem vel sagittis scelerisque. Integer facilisis urna nec ipsum.</p>
+    </div>
+  </div>
+
+</body>
+</html>
